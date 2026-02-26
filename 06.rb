@@ -438,3 +438,5 @@ def bluearchive
   writeimage("t.ppm")
   return 
 end
+
+bluearchive
